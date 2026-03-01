@@ -1,0 +1,458 @@
+/**********************
+
+       RESET CSS
+
+**********************/
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed, 
+figure, figcaption, footer, header, hgroup, 
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	font-size: 100%;
+	font: inherit;
+	vertical-align: baseline;
+}
+/* HTML5 display-role reset for older browsers */
+article, aside, details, figcaption, figure, 
+footer, header, hgroup, menu, nav, section {
+	display: block;
+}
+body {
+	line-height: 1.6;
+    background: #f8f9fa;
+}
+ol, ul {
+	list-style: none;
+}
+blockquote, q {
+	quotes: none;
+}
+blockquote:before, blockquote:after,
+q:before, q:after {
+	content: '';
+	content: none;
+}
+table {
+	border-collapse: collapse;
+	border-spacing: 0;
+}
+
+/**********************
+
+   Variable et Class
+
+**********************/
+
+:root {
+    --primary: #2563eb;
+    --secondary: #7c3aed;
+    --accent: #06b6d4;
+    --danger: #ef4444;
+    --dark: #1f2937;
+    --light: #f8f9fa;
+    --text: #374151;
+    --text-light: #6b7280;
+    --border: #e5e7eb;
+    --shadow: 0 4px 6px rgba(0, 0, 0, 0.07);
+    --shadow-lg: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.container {
+    width: 90%;
+    max-width: 90%;
+    margin: 0 auto;
+}
+
+section .container {
+    margin: 50px auto;
+    width: 80%;
+}
+
+.noBorder {
+    border: none !important;
+}
+
+.top10 {
+    margin-top: 10px;
+}
+
+/**********************
+
+          CV STYLES
+
+**********************/
+
+html {
+    background: var(--light);
+    min-width: 100vw;
+    min-height: 100vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    border: none;
+    background: var(--light);
+    color: var(--text);
+    width: 90%;
+    max-width: 1000px;
+    min-height: 100vh;
+    margin: 0 auto;
+    border-radius: 8px;
+    box-shadow: var(--shadow-lg);
+    overflow-x: hidden;
+}
+
+/* HEADER STYLES */
+header {
+    background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+    color: #fff;
+    padding: 50px 0;
+    position: relative;
+    overflow: hidden;
+}
+
+header::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    right: -10%;
+    width: 400px;
+    height: 400px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+}
+
+header ul {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 30px;
+    align-items: center;
+    position: relative;
+    z-index: 1;
+}
+
+header ul li {
+    padding: 0;
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.9);
+    line-height: 1.6;
+}
+
+header ul li strong {
+    display: block;
+    text-transform: uppercase;
+    color: #fff;
+    font-size: 11px;
+    font-weight: 600;
+    margin-bottom: 5px;
+    letter-spacing: 1px;
+}
+
+header ul li:first-child {
+    grid-column: 1;
+    text-align: left;
+}
+
+header ul li #prenom, 
+header ul li #nom {
+    display: block;
+    text-transform: uppercase;
+    line-height: 1;
+}
+/* MAIN CONTENT */
+main {
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    gap: 10px;
+}
+
+/* SIDEBAR */
+aside {
+    background: linear-gradient(180deg, #f3f4f6 0%, #e5e7eb 100%);
+    padding: 40px 30px;
+    border-radius: 8px 0 0 8px;
+}
+
+aside img {
+    width: 100%;
+    max-width: 200px;
+    margin: 0 auto 30px;
+    display: block;
+    border-radius: 50%;
+    border: 4px solid var(--primary);
+    box-shadow: var(--shadow);
+}
+
+aside h2,
+section article h2 {
+    font-size: 14px;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 18px;
+    color: var(--dark);
+    letter-spacing: 0.5px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid var(--primary);
+}
+
+/* SECTION CONTENT */
+section {
+    padding: 40px;
+    background: #fff;
+    border-radius: 0 8px 8px 0;
+}
+
+section article {
+    margin-bottom: 45px;
+    padding-bottom: 40px;
+    border-bottom: 1px solid var(--border);
+}
+
+section article:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+section article h2 {
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    display: block;
+}
+
+section article p {
+    color: var(--text);
+    line-height: 1.7;
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+section article h6 {
+    color: var(--text-light);
+    font-weight: 600;
+    font-size: 13px;
+    margin: 15px 0;
+    font-style: italic;
+}
+
+/* EXPERIENCE & EDUCATION LIST */
+section article ul {
+    list-style: none;
+    padding: 0;
+}
+
+section article li.exp {
+    display: grid;
+    grid-template-columns: 120px 1fr;
+    gap: 20px;
+    margin-bottom: 25px;
+    padding-bottom: 25px;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+section article li.exp:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+}
+/* FOOTER */
+footer {
+    background: var(--dark);
+    color: #fff;
+    padding: 30px;
+    text-align: center;
+    border-radius: 0 0 8px 0;
+}
+
+footer ul {
+    display: none;
+}
+
+footer p {
+    margin: 0;
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.7);
+    justify-content: center;
+}
+
+section article li.exp span.desc {
+    padding-left: 20px;
+    line-height: 1.4;
+    color: var(--texte);
+}
+
+section article li.exp span.desc strong {
+    font-weight: bold;   
+}
+
+footer {
+    background: var(--bgNoir);
+    height: 50px;
+}
+
+footer ul {
+    display: grid;
+    grid-template-columns: 2fr 5fr;
+}
+
+fo UTILITIES */
+.container {
+    width: 90%;
+    max-width: 90%;
+    margin: 0 auto;
+}
+
+.noBorder {
+    border: none !important;
+}
+
+.top10 {
+    margin-top: 10px;
+}
+
+/* TRANSITIONS & HOVER EFFECTS */
+a {
+    transition: all 0.3s ease;
+}
+
+a:hover {
+    color: var(--primary);
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 1024px) {
+    body {
+        width: 95%;
+        margin: 20px auto;
+    }
+
+    main {
+        grid-template-columns: 1fr;
+    }
+
+    aside {
+        border-radius: 8px 8px 0 0;
+    }
+
+    section {
+        border-radius: 0 0 8px 8px;
+    }
+
+    header ul {
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+    }
+
+    header ul li #prenom {
+        font-size: 20px;
+    }
+
+    header ul li #nom {
+        font-size: 26px;
+    }
+}
+
+@media (max-width: 768px) {
+    body {
+        width: 100%;
+        border-radius: 0;
+        box-shadow: none;
+        margin: 0;
+    }
+
+    header {
+        padding: 40px 20px;
+    }
+
+    header ul {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    header ul li {
+        font-size: 13px;
+    }
+
+    header ul li strong {
+        font-size: 10px;
+    }
+
+    header ul li #prenom {
+        font-size: 18px;
+    }
+
+    header ul li #nom {
+        font-size: 24px;
+    }
+
+    aside {
+        padding: 30px 20px;
+        border-radius: 0;
+    }
+
+    aside img {
+        max-width: 150px;
+    }
+
+    section {
+        padding: 30px 20px;
+        border-radius: 0;
+    }
+
+    section article li.exp {
+        grid-template-columns: 80px 1fr;
+        gap: 15px;
+    }
+
+    footer {
+        border-radius: 0
+    }
+    header ul li:nth-child(4) {
+        padding-bottom: 30px; 
+        padding-left: 0%;
+    }
+    header ul li {
+        height: auto;
+        padding: 20px 0;
+        text-align: center;
+    }
+    aside {
+        text-align: center;
+    }
+    aside img {
+        max-width: 300px;
+    }
+    main {
+        grid-template-columns: 1fr;
+    }
+    section article, section article h2 {
+        border: none;
+    }
+    section article li.exp {
+        grid-template-columns: 85px auto;
+    }
+    section article li span.periode {
+        font-size: 12px;
+    }
+    footer ul {
+        grid-template-columns: 0fr 1fr;
+    }
+    footer ul li {
+        display: none;
+    }
+    footer p {
+        display: block;
+    }
+}
